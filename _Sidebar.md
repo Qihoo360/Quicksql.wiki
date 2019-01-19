@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/Qihoo360/Quicksql/wiki/Getting-Started)
